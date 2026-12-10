@@ -17,3 +17,9 @@ can reach the deals. Skin: Golden Age Liner (navy / cream / coral).
 1. Update `deals.json` with the newly verified prices/deals (keep the shape).
 2. Run `python3 build_site.py`.
 3. Commit and push `index.html` + `deals.json`. Pages rebuilds automatically.
+
+**Past-sailing cutoff (Douglas's standing rule, Dec 10, 2026):** once a
+sailing date passes, it leaves the board automatically — `build_site.py`
+prunes past sailings at build time and `template.html` prunes again in the
+visitor's browser at view time (America/New_York). No manual cleanup needed;
+past entries may sit in `deals.json` between re-checks without ever showing.
