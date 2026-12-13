@@ -1134,11 +1134,11 @@
              panel says so). -->
         <div class="ios-btns">
           <button type="button" class="crosspromo-btn" data-buy="ios12" aria-expanded="false" aria-controls="buyPanel">Got Games $4.99</button>
-          <button type="button" class="crosspromo-btn" data-buy="ioslab" aria-expanded="false" aria-controls="buyPanel">One More Try Lab $4.99</button>
         </div>
-        <div class="ios-deal">
-          <button type="button" class="crosspromo-btn crosspromo-btn--deal" data-buy="iosboth" aria-expanded="false" aria-controls="buyPanel">Get both bundles</button>
-        </div>
+        <!-- One More Try Lab iOS + iOS bundle buttons PULLED (Douglas,
+             Dec 13, 2026): their panel CTAs were #app-launch placeholders
+             while Lab is not live on the App Store. Restore both buttons
+             (and the ioslab/iosboth BUY entries) when Lab goes live. -->
         <!-- Purchase panel — every buy button in this band (iOS tabs and
              Windows bundle buttons) opens this panel with that bundle's
              game list and its own buy button inside. Content is set by
@@ -1693,21 +1693,6 @@
             list: itemsHtml(AF_GAMES),
             cta: { label: "Got Games $4.99", href: "https://apps.apple.com/app/id6828617899", external: true },
             note: "In the AnchorFare app · Launches November 27 · the Windows bundles below are available now"
-          },
-          ioslab: {
-            title: "One More Try Lab — iPhone & iPad",
-            facts: "$4.99 · fully offline · a separate app from the AnchorFare games",
-            list: labListHtml(),
-            cta: { label: "One More Try Lab $4.99", href: "#app-launch" },
-            note: "One More Try Lab is its own app — coming to the App Store on November 27 for $4.99 · the Windows bundles below are available now"
-          },
-          iosboth: {
-            title: "Both apps — iPhone & iPad",
-            facts: "Got Games + One More Try Lab · fully offline",
-            list: '<p class="buy-list-head">Got Games — the AnchorFare games</p>' + itemsHtml(AF_GAMES) +
-              '<p class="buy-list-head">One More Try Lab</p>' + labListHtml(),
-            cta: { label: "Get both bundles", href: "#app-launch" },
-            note: "Both apps are $4.99 each in the App Store · the $8.99 bundle price applies to the Windows downloads below · launches November 27"
           },
           wingot: {
             title: "Got Games — for Windows",
