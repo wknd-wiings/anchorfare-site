@@ -1120,9 +1120,9 @@
 
       <!-- Games strip -->
       <section class="games" id="gamesBand" aria-label="Offline games">
-        <p class="games-eyebrow">For iPhone &amp; iPad (iOS)</p>
+        <p class="games-eyebrow">Offline games</p>
         <h2>Offline Games That Sail With You — <span class="accent">no network, no problem.</span></h2>
-        <p>These games ride with you in your pocket and play fully offline, bow to stern. All games $4.99 on iPhone and iPad.</p>
+        <p>These games ride with you and play fully offline, bow to stern. The Windows bundles below are available now — the iPhone &amp; iPad versions land the moment they are live on the App Store.</p>
         <!-- No game-name pills on the band (Douglas, Nov 18): the buy
              tabs open the purchase panel below, and the panel is where
              the games are listed. One consolidated iOS block mirroring
@@ -1132,9 +1132,11 @@
              promise (the App Store sells the apps at $4.99 each — the
              $8.99 bundle price is for the Windows downloads, and the
              panel says so). -->
-        <div class="ios-btns">
-          <button type="button" class="crosspromo-btn" data-buy="ios12" aria-expanded="false" aria-controls="buyPanel">Got Games $4.99</button>
-        </div>
+        <!-- Got Games iOS button PULLED (Douglas, Dec 14, 2026): its App
+             Store link was a 404 — Got Games has no public App Store
+             page while it is not set for sale in any country. Restore
+             this button (and the ios12 BUY entry) when Got Games is
+             actually buyable on the App Store. -->
         <!-- One More Try Lab iOS + iOS bundle buttons PULLED (Douglas,
              Dec 13, 2026): their panel CTAs were #app-launch placeholders
              while Lab is not live on the App Store. Restore both buttons
@@ -1148,7 +1150,7 @@
           <h3 class="buy-panel-title" id="bpTitle"></h3>
           <p class="game-preview-facts" id="bpFacts"></p>
           <div class="buy-list" id="bpList"></div>
-          <a class="crosspromo-btn game-preview-cta" id="bpCta" href="https://apps.apple.com/app/id6828617899">Buy</a>
+          <a class="crosspromo-btn game-preview-cta" id="bpCta" href="https://buy.stripe.com/9B614n7wydafbBMeyT7g400">Buy</a>
           <p class="game-preview-note" id="bpNote"></p>
         </div>
         <!-- Computer bundles strip — the McKrazies Windows bundles via live
@@ -1687,13 +1689,6 @@
             itemsHtml(["Roulette", "Blackjack", "Poker", "Craps", "Slots"]);
         }
         var BUY = {
-          ios12: {
-            title: "Got Games — iPhone & iPad",
-            facts: "Got Games — $4.99 · fully offline · bow to stern",
-            list: itemsHtml(AF_GAMES),
-            cta: { label: "Got Games $4.99", href: "https://apps.apple.com/app/id6828617899", external: true },
-            note: "In the AnchorFare app · Launches November 27 · the Windows bundles below are available now"
-          },
           wingot: {
             title: "Got Games — for Windows",
             facts: "All 26 games — $4.99 · Windows download · fully offline",
